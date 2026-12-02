@@ -1,56 +1,67 @@
 class Solution {
-
     int[] parent;
+    int[] size;
 
     public String smallestStringWithSwaps(String s, List<List<Integer>> pairs) {
         int n = s.length();
+
         parent = new int[n];
+        size = new int[n];
 
-        for(int i=0;i<n;i++){
+        for (int i = 0; i < n; i++) {
             parent[i] = i;
+            size[i] = 1;
         }
 
-        for(List<Integer> pair : pairs){
-            int a = pair.get(0);
-            int b = pair.get(1);
-
-            union(a,b);
+        for (List<Integer> pair : pairs) {
+            union(pair.get(0), pair.get(1));
         }
 
-        Map<Integer, PriorityQueue<Character>> map = new HashMap<>();
+        Map<Integer, List<Character>> map = new HashMap<>();
 
-        for(int i=0;i<n;i++){
+        for (int i = 0; i < n; i++) {
             int root = find(i);
 
-            map.putIfAbsent(root, new PriorityQueue<>());
-            map.get(root).offer(s.charAt(i));
+            map.computeIfAbsent(root, k -> new ArrayList<>()).add(s.charAt(i));
         }
 
-        StringBuilder result = new StringBuilder();
+        for (List<Character> list : map.values()) {
+            Collections.sort(list);
+        }
 
-        for(int i=0;i<n;i++){
+        int[] index = new int[n];
+        StringBuilder ans = new StringBuilder();
+
+        for (int i = 0; i < n; i++) {
             int root = find(i);
-            result.append(map.get(root).poll());
+            List<Character> list = map.get(root);
+            ans.append(list.get(index[root]++));
         }
 
-        return result.toString();
-
+        return ans.toString();
     }
 
-    public int find(int x){
-        if(parent[x] != x){
-            parent[x] = find(parent[x]);
+    private int find(int x) {
+        while (parent[x] != x) {
+            parent[x] = parent[parent[x]];
+            x = parent[x];
         }
-
-        return parent[x];
+        return x;
     }
 
-    public void union(int a, int b){
-        int roota = find(a);
-        int rootb = find(b);
+    private void union(int a, int b) {
+        int rootA = find(a);
+        int rootB = find(b);
 
-        if(roota != rootb){
-            parent[roota] = rootb;
+        if (rootA == rootB) return;
+
+        if (size[rootA] < size[rootB]) {
+            int temp = rootA;
+            rootA = rootB;
+            rootB = temp;
         }
+
+        parent[rootB] = rootA;
+        size[rootA] += size[rootB];
     }
 }
