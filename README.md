@@ -48,4 +48,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3884-first-matching-character-from-both-ends](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/3884-first-matching-character-from-both-ends) |
+## Database
+|  |
+| ------- |
+| [1661-average-time-of-process-per-machine](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/1661-average-time-of-process-per-machine) |
 <!---LeetCode Topics End-->
