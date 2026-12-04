@@ -1,18 +1,13 @@
 class Solution {
     public int firstMatchingIndex(String s) {
-        int result = -1;
-        int mid = s.length()/2;
+        int n = s.length();
 
-        int i=0;
-
-        while(i<=mid){
-            if(s.charAt(i) == s.charAt(s.length()-i-1)){
-                result = i;
-                break;
+        for(int i=0;i<n;i++){
+            if(s.charAt(i) == s.charAt(n-i-1)){
+                return i;
             }
-            i++;
         }
 
-        return result;
+        return -1;
     }
 }
