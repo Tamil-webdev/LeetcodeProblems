@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/1202-smallest-string-with-swaps) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/2097-valid-arrangement-of-pairs) |
+| [2256-minimum-average-difference](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/2256-minimum-average-difference) |
 ## Hash Table
 |  |
 | ------- |
@@ -87,4 +88,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+## Prefix Sum
+|  |
+| ------- |
+| [2256-minimum-average-difference](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/2256-minimum-average-difference) |
 <!---LeetCode Topics End-->
