@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0169-majority-element](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/0169-majority-element) |
 | [1202-smallest-string-with-swaps](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/1202-smallest-string-with-swaps) |
+| [1394-find-lucky-integer-in-an-array](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/1394-find-lucky-integer-in-an-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/2295-replace-elements-in-an-array) |
@@ -15,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0169-majority-element](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/0169-majority-element) |
 | [1202-smallest-string-with-swaps](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/1202-smallest-string-with-swaps) |
+| [1394-find-lucky-integer-in-an-array](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/1394-find-lucky-integer-in-an-array) |
 | [2295-replace-elements-in-an-array](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/2295-replace-elements-in-an-array) |
 ## String
 |  |
@@ -116,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/0169-majority-element) |
+| [1394-find-lucky-integer-in-an-array](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/1394-find-lucky-integer-in-an-array) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
