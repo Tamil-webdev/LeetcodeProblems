@@ -1,46 +1,32 @@
-
 class Solution {
+
     public int countPyramids(int[][] grid) {
-        int m = grid.length;
-        int n = grid[0].length;
+        return count(grid, 0, 1) + count(grid, grid.length - 1, -1);
+    }
 
-        int[][] dp = new int[m][n];
-        int count = 0;
+    private int count(int[][] grid, int start, int step) {
+        int cols = grid[0].length;
+        int[] previous = new int[cols + 2];
+        int[] current = new int[cols + 2];
+        int total = 0;
 
-        for (int i = m - 1; i >= 0; i--) {
-            for (int j = 0; j < n; j++) {
-                if (grid[i][j] == 1) {
-                    dp[i][j] = 1;
-
-                    if (i + 1 < m && j - 1 >= 0 && j + 1 < n) {
-                        dp[i][j] += Math.min(
-                                dp[i + 1][j - 1],
-                                Math.min(dp[i + 1][j], dp[i + 1][j + 1]));
-                    }
-
-                    count += dp[i][j] - 1;
+        for (int row = start; row >= 0 && row < grid.length; row += step) {
+            for (int col = 1; col <= cols; col++) {
+                if (grid[row][col - 1] == 0) {
+                    current[col] = 0;
+                    continue;
                 }
+
+                int height = Math.min(previous[col], Math.min(previous[col - 1], previous[col + 1]));
+                current[col] = height + 1;
+                total += height;
             }
+
+            int[] swap = previous;
+            previous = current;
+            current = swap;
         }
 
-        dp = new int[m][n];
-
-        for (int i = 0; i < m; i++) {
-            for (int j = 0; j < n; j++) {
-                if (grid[i][j] == 1) {
-                    dp[i][j] = 1;
-
-                    if (i - 1 >= 0 && j - 1 >= 0 && j + 1 < n) {
-                        dp[i][j] += Math.min(
-                                dp[i - 1][j - 1],
-                                Math.min(dp[i - 1][j], dp[i - 1][j + 1]));
-                    }
-
-                    count += dp[i][j] - 1;
-                }
-            }
-        }
-
-        return count;
+        return total;
     }
 }
