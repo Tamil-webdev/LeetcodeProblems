@@ -1,18 +1,18 @@
 class Solution {
     public int findLucky(int[] arr) {
-        HashMap<Integer, Integer> map = new HashMap<>();
-        int num=-1;
+        int[] a = new int[501];
 
         for(int i=0;i<arr.length;i++){
-            map.put(arr[i], map.getOrDefault(arr[i],0)+1);
+            a[arr[i]]++;
         }
 
-        for(int key : map.keySet()){
-            if(key == map.get(key)){
-                num = Math.max(num,key);
+        int lucky = -1;
+        for(int i=1;i<a.length;i++){
+            if(a[i] == i){
+                lucky = i;
             }
         }
 
-        return num;
+        return lucky;
     }
 }
