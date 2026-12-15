@@ -127,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2651-calculate-delayed-arrival-time](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/2651-calculate-delayed-arrival-time) |
 | [2652-sum-multiples](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/2652-sum-multiples) |
 | [2894-divisible-and-non-divisible-sums-difference](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/2894-divisible-and-non-divisible-sums-difference) |
+| [3099-harshad-number](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/3099-harshad-number) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3894-traffic-signal-color](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/3894-traffic-signal-color) |
 ## Divide and Conquer
