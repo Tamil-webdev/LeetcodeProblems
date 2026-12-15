@@ -121,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1025-divisor-game](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/1025-divisor-game) |
 | [1688-count-of-matches-in-tournament](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/1688-count-of-matches-in-tournament) |
 | [2413-smallest-even-multiple](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/2413-smallest-even-multiple) |
+| [2651-calculate-delayed-arrival-time](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/2651-calculate-delayed-arrival-time) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3894-traffic-signal-color](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/3894-traffic-signal-color) |
 ## Divide and Conquer
