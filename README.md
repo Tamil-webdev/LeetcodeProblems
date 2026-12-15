@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/3894-traffic-signal-color) |
 | [3983-subsequence-after-one-replacement](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/3983-subsequence-after-one-replacement) |
 ## Depth-First Search
 |  |
@@ -84,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [2295-replace-elements-in-an-array](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/2295-replace-elements-in-an-array) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3894-traffic-signal-color](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/3894-traffic-signal-color) |
 ## Eulerian Circuit
 |  |
 | ------- |
@@ -115,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0292-nim-game](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/0292-nim-game) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3894-traffic-signal-color](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/3894-traffic-signal-color) |
 ## Divide and Conquer
 |  |
 | ------- |
