@@ -101,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [1025-divisor-game](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/1025-divisor-game) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Greedy
@@ -116,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/0292-nim-game) |
+| [1025-divisor-game](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/1025-divisor-game) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3894-traffic-signal-color](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/3894-traffic-signal-color) |
 ## Divide and Conquer
@@ -139,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/0292-nim-game) |
+| [1025-divisor-game](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/1025-divisor-game) |
 ## Minimax
 |  |
 | ------- |
@@ -147,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/0292-nim-game) |
+| [1025-divisor-game](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/1025-divisor-game) |
 ## Nim Game
 |  |
 | ------- |
@@ -155,6 +159,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/0292-nim-game) |
+| [1025-divisor-game](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/1025-divisor-game) |
 ## Matrix
 |  |
 | ------- |
