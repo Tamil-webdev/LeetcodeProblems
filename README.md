@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0169-majority-element](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/0169-majority-element) |
 | [0219-contains-duplicate-ii](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/0219-contains-duplicate-ii) |
+| [0485-max-consecutive-ones](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/0485-max-consecutive-ones) |
 | [1202-smallest-string-with-swaps](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/1202-smallest-string-with-swaps) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/1394-find-lucky-integer-in-an-array) |
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
