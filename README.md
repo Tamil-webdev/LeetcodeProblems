@@ -133,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2652-sum-multiples](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/2652-sum-multiples) |
 | [2894-divisible-and-non-divisible-sums-difference](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/2894-divisible-and-non-divisible-sums-difference) |
 | [3099-harshad-number](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/3099-harshad-number) |
+| [3345-smallest-divisible-digit-product-i](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3783-mirror-distance-of-an-integer](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/3783-mirror-distance-of-an-integer) |
 | [3894-traffic-signal-color](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/3894-traffic-signal-color) |
@@ -186,4 +187,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2413-smallest-even-multiple](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/2413-smallest-even-multiple) |
+## Enumeration
+|  |
+| ------- |
+| [3345-smallest-divisible-digit-product-i](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/3345-smallest-divisible-digit-product-i) |
 <!---LeetCode Topics End-->
