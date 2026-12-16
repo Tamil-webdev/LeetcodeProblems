@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0066-plus-one](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/0066-plus-one) |
 | [0169-majority-element](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/0169-majority-element) |
 | [0219-contains-duplicate-ii](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/0219-contains-duplicate-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/1202-smallest-string-with-swaps) |
@@ -123,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/0009-palindrome-number) |
+| [0066-plus-one](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/0066-plus-one) |
 | [0263-ugly-number](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/0263-ugly-number) |
 | [0292-nim-game](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/0292-nim-game) |
 | [0507-perfect-number](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/0507-perfect-number) |
