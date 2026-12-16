@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0066-plus-one](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/0066-plus-one) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0169-majority-element](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/0169-majority-element) |
 | [0219-contains-duplicate-ii](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/0219-contains-duplicate-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/1202-smallest-string-with-swaps) |
@@ -108,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [1025-divisor-game](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/1025-divisor-game) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/2088-count-fertile-pyramids-in-a-land) |
