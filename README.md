@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/0066-plus-one) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0169-majority-element](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/0169-majority-element) |
+| [0189-rotate-array](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/0189-rotate-array) |
 | [0219-contains-duplicate-ii](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/0219-contains-duplicate-ii) |
 | [0485-max-consecutive-ones](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/0485-max-consecutive-ones) |
 | [1202-smallest-string-with-swaps](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/1202-smallest-string-with-swaps) |
@@ -77,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0189-rotate-array](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/0189-rotate-array) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/3884-first-matching-character-from-both-ends) |
 | [3983-subsequence-after-one-replacement](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/3983-subsequence-after-one-replacement) |
 ## Database
@@ -129,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0009-palindrome-number](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/0009-palindrome-number) |
 | [0066-plus-one](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/0066-plus-one) |
+| [0189-rotate-array](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/0189-rotate-array) |
 | [0263-ugly-number](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/0263-ugly-number) |
 | [0292-nim-game](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/0292-nim-game) |
 | [0507-perfect-number](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/0507-perfect-number) |
