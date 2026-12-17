@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0657-robot-return-to-origin](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/0657-robot-return-to-origin) |
 | [1202-smallest-string-with-swaps](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/1202-smallest-string-with-swaps) |
 | [1844-replace-all-digits-with-characters](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/1844-replace-all-digits-with-characters) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
@@ -99,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0657-robot-return-to-origin](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/0657-robot-return-to-origin) |
 | [1688-count-of-matches-in-tournament](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/1688-count-of-matches-in-tournament) |
 | [2295-replace-elements-in-an-array](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/2295-replace-elements-in-an-array) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/3561-resulting-string-after-adjacent-removals) |
