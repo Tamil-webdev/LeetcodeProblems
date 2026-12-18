@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0146-lru-cache](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/0146-lru-cache) |
 | [0169-majority-element](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/0169-majority-element) |
 | [0219-contains-duplicate-ii](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/0219-contains-duplicate-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/1202-smallest-string-with-swaps) |
@@ -227,5 +228,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Linked List
 |  |
 | ------- |
+| [0146-lru-cache](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/0146-lru-cache) |
 | [0876-middle-of-the-linked-list](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/0876-middle-of-the-linked-list) |
+## Design
+|  |
+| ------- |
+| [0146-lru-cache](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/0146-lru-cache) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [0146-lru-cache](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/0146-lru-cache) |
 <!---LeetCode Topics End-->
