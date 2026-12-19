@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
 | [1550-three-consecutive-odds](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/1550-three-consecutive-odds) |
 | [1572-matrix-diagonal-sum](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/1572-matrix-diagonal-sum) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/2097-valid-arrangement-of-pairs) |
@@ -43,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0709-to-lower-case](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/0709-to-lower-case) |
 | [1202-smallest-string-with-swaps](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/1202-smallest-string-with-swaps) |
 | [1844-replace-all-digits-with-characters](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/1844-replace-all-digits-with-characters) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2255-count-prefixes-of-a-given-string](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/2255-count-prefixes-of-a-given-string) |
@@ -93,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/0189-rotate-array) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0876-middle-of-the-linked-list](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/0876-middle-of-the-linked-list) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/3884-first-matching-character-from-both-ends) |
 | [3983-subsequence-after-one-replacement](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/3983-subsequence-after-one-replacement) |
 ## Database
