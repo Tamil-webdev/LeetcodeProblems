@@ -135,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0657-robot-return-to-origin](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/0657-robot-return-to-origin) |
 | [1688-count-of-matches-in-tournament](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/1688-count-of-matches-in-tournament) |
 | [2295-replace-elements-in-an-array](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/2295-replace-elements-in-an-array) |
+| [2582-pass-the-pillow](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/2582-pass-the-pillow) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3894-traffic-signal-color](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/3894-traffic-signal-color) |
 ## Eulerian Circuit
@@ -183,6 +184,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1688-count-of-matches-in-tournament](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/1688-count-of-matches-in-tournament) |
 | [2119-a-number-after-a-double-reversal](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/2119-a-number-after-a-double-reversal) |
 | [2413-smallest-even-multiple](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/2413-smallest-even-multiple) |
+| [2582-pass-the-pillow](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/2582-pass-the-pillow) |
 | [2651-calculate-delayed-arrival-time](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/2651-calculate-delayed-arrival-time) |
 | [2652-sum-multiples](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/2652-sum-multiples) |
 | [2894-divisible-and-non-divisible-sums-difference](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/2894-divisible-and-non-divisible-sums-difference) |
