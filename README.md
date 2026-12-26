@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2256-minimum-average-difference](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/2295-replace-elements-in-an-array) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3842-toggle-light-bulbs](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/3842-toggle-light-bulbs) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Hash Table
 |  |
@@ -38,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2262-total-appeal-of-a-string](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/2262-total-appeal-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/2295-replace-elements-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/3842-toggle-light-bulbs) |
 ## String
 |  |
 | ------- |
@@ -81,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3842-toggle-light-bulbs](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/3842-toggle-light-bulbs) |
 ## Graph Theory
 |  |
 | ------- |
@@ -139,6 +142,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2295-replace-elements-in-an-array](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/2295-replace-elements-in-an-array) |
 | [2582-pass-the-pillow](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/2582-pass-the-pillow) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3842-toggle-light-bulbs](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/3842-toggle-light-bulbs) |
 | [3894-traffic-signal-color](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/3894-traffic-signal-color) |
 ## Eulerian Circuit
 |  |
