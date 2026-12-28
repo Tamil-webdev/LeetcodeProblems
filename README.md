@@ -145,6 +145,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3842-toggle-light-bulbs](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/3842-toggle-light-bulbs) |
 | [3894-traffic-signal-color](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/3894-traffic-signal-color) |
+| [3959-check-good-integer](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/3959-check-good-integer) |
 ## Eulerian Circuit
 |  |
 | ------- |
@@ -204,6 +205,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3783-mirror-distance-of-an-integer](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/3783-mirror-distance-of-an-integer) |
 | [3894-traffic-signal-color](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/3894-traffic-signal-color) |
 | [3908-valid-digit-number](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/3908-valid-digit-number) |
+| [3959-check-good-integer](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/3959-check-good-integer) |
 ## Divide and Conquer
 |  |
 | ------- |
