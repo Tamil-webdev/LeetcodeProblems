@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0219-contains-duplicate-ii](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/0219-contains-duplicate-ii) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/0240-search-a-2d-matrix-ii) |
 | [0485-max-consecutive-ones](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/0485-max-consecutive-ones) |
+| [0697-degree-of-an-array](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/0697-degree-of-an-array) |
 | [1202-smallest-string-with-swaps](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/1202-smallest-string-with-swaps) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/1394-find-lucky-integer-in-an-array) |
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
@@ -36,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0146-lru-cache](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/0146-lru-cache) |
 | [0169-majority-element](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/0169-majority-element) |
 | [0219-contains-duplicate-ii](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/0219-contains-duplicate-ii) |
+| [0697-degree-of-an-array](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/0697-degree-of-an-array) |
 | [1202-smallest-string-with-swaps](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/1202-smallest-string-with-swaps) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/1394-find-lucky-integer-in-an-array) |
 | [2262-total-appeal-of-a-string](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/2262-total-appeal-of-a-string) |
