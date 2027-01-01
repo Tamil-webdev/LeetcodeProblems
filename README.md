@@ -287,6 +287,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0240-search-a-2d-matrix-ii](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/0240-search-a-2d-matrix-ii) |
+| [0278-first-bad-version](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/0278-first-bad-version) |
 ## Linked List
 |  |
 | ------- |
@@ -312,4 +313,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Tamil-webdev/LeetcodeProblems/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
